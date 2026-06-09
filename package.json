@@ -1,0 +1,20 @@
+{
+  "name": "learn-ts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "tsc --noEmit",
+    "l1": "tsx src/01-foundations.ts",
+    "l2": "tsx src/02-types.ts",
+    "l3": "tsx src/03-shapes.ts",
+    "l4": "tsx src/04-unions.ts",
+    "l5": "tsx src/05-generics.ts",
+    "l6": "tsx src/06-practical.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^25.9.2",
+    "tsx": "^4.22.4",
+    "typescript": "^6.0.3"
+  }
+}
